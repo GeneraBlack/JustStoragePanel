@@ -26,7 +26,7 @@ public final class JustStoragePanel {
         ModBlocks.ITEMS.register(modEventBus);
         ModMenus.MENUS.register(modEventBus);
 
-        modContainer.registerConfig(ModConfig.Type.SERVER, JustStoragePanelConfig.SERVER_SPEC);
+        modContainer.registerConfig(ModConfig.Type.SYNCED, JustStoragePanelConfig.SERVER_SPEC);
         modContainer.registerConfig(ModConfig.Type.CLIENT, JustStoragePanelConfig.CLIENT_SPEC);
 
         modEventBus.addListener(this::addCreative);

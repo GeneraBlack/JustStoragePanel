@@ -23,6 +23,7 @@ public final class JustStoragePanelJeiRuntime {
         return runtime != null;
     }
 
+    @SuppressWarnings("removal")
     public static void openCraftingRecipes(String filterText) {
         IJeiRuntime jeiRuntime = runtime;
         if (jeiRuntime == null) {

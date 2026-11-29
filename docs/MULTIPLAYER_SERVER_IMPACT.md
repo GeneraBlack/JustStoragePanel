@@ -75,7 +75,7 @@ Configuration
 
 These defaults are configurable:
 
-- Server passive refresh interval: `config/juststoragepanel-server.toml`
+- Server passive refresh interval: `<world>/serverconfig/juststoragepanel-synced.toml`
 - Client search debounce delay: `config/juststoragepanel-client.toml`
 
 Current config keys:

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.4
+
+- Fixed startup crash (`java.lang.NoSuchFieldError: ModConfig$Type.SERVER`) on stable NeoForge 26.3 (`26.3.0.37-beta`+ / `26.3.0.118`) by migrating synced server config registration to `ModConfig.Type.SYNCED`.
+- Updated the 26.3 build baseline to NeoForge `26.3.0.118` and JEI `31.23.0.130` while keeping compatible dependency ranges (`[26.3.0.76,)` for NeoForge and `[31.14.0.72,)` for JEI).
+
 ## 1.6.3
 
 - Fixed double chest items appearing twice in the storage panel when cables connect to both halves.

@@ -28,7 +28,7 @@ Requirements
 ------------
 
 - Minecraft 26.3
-- NeoForge 26.3.0.1-beta
+- NeoForge 26.3.0.76+ (built against 26.3.0.118)
 - Java 25
 
 Building
@@ -45,7 +45,7 @@ This release line requires Java 25 for local development and CI.
 The generated artifact is written to build/libs and is named like this:
 
 ```text
-juststoragepanel-26.3-1.6.1.jar
+juststoragepanel-26.3-1.6.4.jar
 ```
 
 Publishing

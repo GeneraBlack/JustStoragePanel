@@ -12,7 +12,7 @@ This document tracks the active Just Storage Panel release lines across Minecraf
 | Released compatibility line | 1.21.11 | 21.11.42 | release/1.21.11 | 1.3.x | Last stable 1.21.x line on ModDevGradle. |
 | Released compatibility line | 26.1.2 | 26.1.2.41-beta | release/26.1.2 | 1.4.x | First 26.x release line; Java 25 and 26.1 GUI/input APIs. |
 | Released compatibility line | 26.2 | 26.2.0.79 | release/26.2 | 1.5.x | Compatibility line for Minecraft 26.2. |
-| Current release line | 26.3 | 26.3.0.1-beta | release/26.3 | 1.6.x | Primary maintained line for Minecraft 26.3. |
+| Current release line | 26.3 | 26.3.0.118 | release/26.3 | 1.6.x | Primary maintained line for Minecraft 26.3. |
 
 ## Current Recommendation
 
@@ -53,8 +53,10 @@ This document tracks the active Just Storage Panel release lines across Minecraf
 | java.toolchain.languageVersion | 25 | build.gradle |
 | minecraft_version | 26.3 | gradle.properties |
 | minecraft_version_range | [26.3] | gradle.properties |
-| neo_version | 26.3.0.1-beta | gradle.properties |
-| jei_version | 31.0.0.5 | gradle.properties |
+| neo_version | 26.3.0.118 | gradle.properties |
+| neo_version_range | [26.3.0.76,) | gradle.properties |
+| jei_version | 31.23.0.130 | gradle.properties |
+| jei_version_range | [31.14.0.72,) | gradle.properties |
 | loader_version_range | [1,) | gradle.properties |
 | mod_version for first 26.3 release | 1.6.0 | gradle.properties |
 
